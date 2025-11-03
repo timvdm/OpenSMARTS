@@ -117,7 +117,7 @@ replaced by *bond_expression*.
   |                          |                                                                                         |
   |                          | *atom_expression* ::= atom_primitive                                                    |
   |                          |   | \| recursive_smarts                                                                 |
-  |                          |   | \| unary_operator atom_experssion                                                   |
+  |                          |   | \| unary_operator atom_expression                                                   |
   |                          |   | \| atom_expression atom_primitive                                                   |
   |                          |   | \| atom_expression binary_operator atom_primitive                                   |
   |                          |                                                                                         |
