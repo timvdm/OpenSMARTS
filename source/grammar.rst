@@ -119,7 +119,7 @@ replaced by *bond_expression*.
   |                          |   | \| recursive_smarts                                                                 |
   |                          |   | \| unary_operator atom_experssion                                                   |
   |                          |   | \| atom_expression atom_primitive                                                   |
-  |                          |   | \| atom_expression binary_operator atom_primitive                                   |
+  |                          |   | \| atom_expression binary_operator atom_expression                                  |
   |                          |                                                                                         |
   |                          | *recursive_smarts* ::= '$(' chain ')'                                                   |
   |                          |                                                                                         |
